@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_SD_CalendarWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_SD_CalendarWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_SD_Calendar",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Calendar-5.0.0.xcframework.zip",
-			checksum: "2750a1d32dfa3a3abbd97ca5a58011d1fc416f1ea62f74dbb37c22cdd163220a"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Calendar-5.0.4.xcframework.zip",
+			checksum: "85fa30b58f3a0cfa76e7056ef04371f89446500f4d9fcda17a106f7a7a6b7310"
 		)
 	]
 )
